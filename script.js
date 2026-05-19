@@ -51,28 +51,30 @@ const apartments = [
     name: "Coral",
     floor: "1. kat, jedan od dva apartmana jedan do drugog",
     image: "galerija/8159D1B0-5C84-4DAF-9D69-7463F8DA547C.jpg",
-    lead: "Placeholder opis za Coral: svijetao apartman od 40 m2 na prvom katu, idealan za par ili obitelj do četiri osobe.",
+    lead: "Svijetao apartman od 40 m2 na prvom katu, savršen za opušten boravak para ili obitelji do četiri osobe.",
     rooms: [
       "Dnevni boravak s kaučem na razvlačenje",
       "Spavaća soba s jednim bračnim krevetom",
       "Kuhinja i blagovaonski dio",
       "Kupaonica s tušem",
-      "Privatna terasa ili balkon",
+      "Privatni balkon",
       "Privatno parkirno mjesto"
     ],
     amenities: [
       "WiFi",
-      "Klima uređaj - placeholder",
+      "Klima uređaj",
       "Hladnjak",
-      "Pećnica",
       "Mikrovalna pećnica",
       "Kuhalo za vodu",
       "Osnovno posuđe i pribor",
-      "TV - placeholder"
+      "TV",
+      "Ručnici",
+      "Posteljina",
+      "Sušilo za kosu"
     ],
     rules: [
-      "Check-in: od 15:00 - placeholder",
-      "Check-out: do 10:00 - placeholder",
+      "Check-in: od 15:00 do 20:00 sati (ili po dogovoru)",
+      "Check-out: do 10:00 sati",
       "Kućni ljubimci nisu dozvoljeni",
       "Zabave i glasna okupljanja nisu dozvoljeni",
       "Pušenje u apartmanu nije dozvoljeno",
@@ -84,28 +86,30 @@ const apartments = [
     name: "Pearl",
     floor: "1. kat, drugi apartman pored apartmana Coral",
     image: "photos/apartmani/IMG_9721.JPG",
-    lead: "Placeholder opis za Pearl: praktičan apartman od 40 m2 na prvom katu, s istim kapacitetom 2+2 i vlastitim parkingom.",
+    lead: "Udoban i moderno uređen apartman s toplom atmosferom, idealan za miran obiteljski odmor blizu mora.",
     rooms: [
       "Dnevni boravak s kaučem na razvlačenje",
       "Spavaća soba s bračnim krevetom",
       "Opremljena kuhinja",
       "Kupaonica",
-      "Vanjski prostor za sjedenje - placeholder",
+      "Privatni balkon",
       "Privatno parkirno mjesto"
     ],
     amenities: [
       "WiFi",
-      "Klima uređaj - placeholder",
+      "Klima uređaj",
       "Hladnjak",
-      "Pećnica",
-      "Kuhalo za vodu",
       "Mikrovalna pećnica",
-      "Posteljina i ručnici - placeholder",
-      "Sredstva za osnovno čišćenje - placeholder"
+      "Kuhalo za vodu",
+      "Osnovno posuđe i pribor",
+      "TV",
+      "Ručnici",
+      "Posteljina",
+      "Sušilo za kosu"
     ],
     rules: [
-      "Check-in: od 15:00 - placeholder",
-      "Check-out: do 10:00 - placeholder",
+      "Check-in: od 15:00 do 20:00 sati (ili po dogovoru)",
+      "Check-out: do 10:00 sati",
       "Kućni ljubimci nisu dozvoljeni",
       "Poštivanje kućnog reda nakon 22:00",
       "Pušenje u apartmanu nije dozvoljeno",
@@ -117,28 +121,30 @@ const apartments = [
     name: "Sea",
     floor: "2. kat",
     image: "galerija/116c75e2-2ebb-449c-b381-b6fed0ae2f91.jpg",
-    lead: "Placeholder opis za Sea: apartman od 40 m2 na drugom katu, s kapacitetom 2+2 i mirnim ugođajem iznad obale.",
+    lead: "Prostran apartman s mediteranskim ugođajem i ugodnim balkonom za lagane ljetne večeri uz obalu.",
     rooms: [
       "Dnevni boravak s kaučem na razvlačenje",
       "Spavaća soba s bračnim krevetom",
       "Kuhinja s blagovaonicom",
       "Kupaonica",
-      "Balkon ili terasa - placeholder",
+      "Privatni balkon",
       "Privatno parkirno mjesto"
     ],
     amenities: [
       "WiFi",
-      "Klima uređaj - placeholder",
+      "Klima uređaj",
       "Hladnjak",
-      "Pećnica",
       "Mikrovalna pećnica",
       "Kuhalo za vodu",
-      "Aparat za kavu - placeholder",
-      "TV - placeholder"
+      "Osnovno posuđe i pribor",
+      "TV",
+      "Ručnici",
+      "Posteljina",
+      "Sušilo za kosu"
     ],
     rules: [
-      "Check-in: od 15:00 - placeholder",
-      "Check-out: do 10:00 - placeholder",
+      "Check-in: od 15:00 do 20:00 sati (ili po dogovoru)",
+      "Check-out: do 10:00 sati",
       "Kućni ljubimci nisu dozvoljeni",
       "Zabave i glasna okupljanja nisu dozvoljeni",
       "Pušenje u apartmanu nije dozvoljeno",
@@ -200,31 +206,30 @@ function init() {
 
 function bindNavigation() {
   let hideTimer;
-  const isInHero = () => {
-    const hero = document.querySelector(".hero");
-    if (!hero) return window.scrollY < 640;
-    return window.scrollY < hero.offsetHeight - 120;
-  };
 
   const showHeaderTemporarily = () => {
-    elements.header.classList.add("is-visible");
     elements.header.classList.toggle("is-scrolled", window.scrollY > 20);
     window.clearTimeout(hideTimer);
 
-    if (isInHero()) {
+    if (window.scrollY < 70 && !elements.siteNav.classList.contains("is-open")) {
+      elements.header.classList.remove("is-visible");
       return;
     }
 
+    elements.header.classList.add("is-visible");
+
     hideTimer = window.setTimeout(() => {
-      if (!elements.siteNav.classList.contains("is-open") && !isInHero()) {
+      if (!elements.siteNav.classList.contains("is-open")) {
         elements.header.classList.remove("is-visible");
       }
     }, 2000);
   };
 
   window.addEventListener("scroll", showHeaderTemporarily, { passive: true });
+  window.addEventListener("hashchange", showHeaderTemporarily);
   window.addEventListener("resize", showHeaderTemporarily);
   showHeaderTemporarily();
+  window.setTimeout(showHeaderTemporarily, 120);
 
   elements.navToggle.addEventListener("click", () => {
     const isOpen = elements.siteNav.classList.toggle("is-open");

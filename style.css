@@ -12,6 +12,7 @@
   --white: #ffffff;
   --danger: #b42318;
   --success: #28715b;
+  --logo-brown: #5b4f47;
   --shadow: 0 24px 60px rgba(36, 59, 83, 0.14);
   --soft-shadow: 0 14px 30px rgba(36, 59, 83, 0.1);
   --radius: 8px;
@@ -82,11 +83,11 @@ svg {
   gap: 28px;
   width: min(100% - 48px, 1240px);
   margin: 20px auto 0;
-  padding: 10px 12px;
+  padding: 10px 14px;
   color: var(--navy);
   border: 1px solid rgba(255, 255, 255, 0.34);
-  border-radius: 999px;
-  background: rgba(250, 248, 244, 0.72);
+  border-radius: 12px;
+  background: rgba(250, 248, 244, 0.94);
   box-shadow: 0 12px 35px rgba(36, 59, 83, 0.08);
   backdrop-filter: blur(18px);
   opacity: 0;
@@ -110,45 +111,22 @@ svg {
 .brand {
   display: inline-flex;
   align-items: center;
-  gap: 12px;
   min-width: 0;
 }
 
 .brand img {
-  width: 58px;
-  height: 58px;
-  border-radius: 50%;
-  object-fit: cover;
-  box-shadow: 0 10px 26px rgba(36, 59, 83, 0.14);
-}
-
-.brand-text {
-  display: grid;
-  gap: 0;
-  line-height: 1;
-}
-
-.brand-text span,
-.brand-text small {
-  color: var(--stone);
-  font-size: 0.72rem;
-  font-weight: 700;
-  letter-spacing: 0.08em;
-  text-transform: uppercase;
-}
-
-.brand-text strong {
-  color: var(--navy);
-  font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: 1.45rem;
-  font-weight: 700;
+  width: 64px;
+  height: 64px;
+  border-radius: var(--radius);
+  object-fit: contain;
 }
 
 .site-nav {
-  justify-self: center;
+  justify-self: end;
   display: flex;
   align-items: center;
   gap: 28px;
+  margin-right: 10px;
   color: var(--navy);
   font-size: 0.78rem;
   font-weight: 800;
@@ -247,14 +225,38 @@ svg {
   width: 100%;
   height: 100%;
   object-fit: cover;
-  object-position: center 48%;
-  transform: scale(1.02);
+  object-position: center center;
+  transform: scale(1.01);
 }
 
 .hero-overlay {
   background:
-    linear-gradient(90deg, rgba(250, 248, 244, 0.92) 0%, rgba(250, 248, 244, 0.66) 35%, rgba(250, 248, 244, 0.18) 67%),
-    linear-gradient(180deg, rgba(250, 248, 244, 0.48) 0%, rgba(250, 248, 244, 0.08) 44%, rgba(250, 248, 244, 0.76) 100%);
+    linear-gradient(90deg, rgba(20, 28, 35, 0.68) 0%, rgba(20, 28, 35, 0.45) 34%, rgba(20, 28, 35, 0.08) 67%, rgba(20, 28, 35, 0) 100%),
+    linear-gradient(180deg, rgba(20, 28, 35, 0.12) 0%, rgba(20, 28, 35, 0.04) 46%, rgba(250, 248, 244, 0.18) 100%);
+}
+
+.hero-logo {
+  position: absolute;
+  z-index: 3;
+  top: 28px;
+  right: 32px;
+  display: inline-flex;
+  width: 88px;
+  height: 88px;
+  align-items: center;
+  justify-content: center;
+  border: 1px solid rgba(250, 248, 244, 0.34);
+  border-radius: var(--radius);
+  background: rgba(91, 79, 71, 0.76);
+  box-shadow: 0 18px 38px rgba(20, 28, 35, 0.22);
+  backdrop-filter: blur(8px);
+}
+
+.hero-logo img {
+  width: 100%;
+  height: 100%;
+  border-radius: var(--radius);
+  object-fit: contain;
 }
 
 .hero-inner {
@@ -267,18 +269,6 @@ svg {
   position: relative;
   max-width: 940px;
   min-width: 0;
-  padding-left: 18px;
-}
-
-.hero-content::before {
-  content: "";
-  position: absolute;
-  left: 0;
-  top: 12px;
-  bottom: 10px;
-  width: 2px;
-  border-radius: 99px;
-  background: linear-gradient(180deg, rgba(166, 124, 82, 0.95), rgba(166, 124, 82, 0.08));
 }
 
 .eyebrow {
@@ -291,13 +281,14 @@ svg {
 }
 
 .hero h1 {
-  max-width: 920px;
+  max-width: 960px;
   margin: 0;
-  color: var(--navy);
+  color: var(--paper);
   font-family: "Cormorant Garamond", Georgia, serif;
-  font-size: clamp(4rem, 7.8vw, 7.15rem);
+  font-size: clamp(4rem, 7.15vw, 6.9rem);
   font-weight: 700;
   line-height: 0.84;
+  text-shadow: 0 18px 46px rgba(0, 0, 0, 0.28);
 }
 
 .hero h1 span {
@@ -306,18 +297,19 @@ svg {
 
 .script-line {
   margin-top: 12px;
-  color: var(--stone);
+  color: #e3bea0;
   font-family: "Allura", "Segoe Script", cursive;
-  font-size: clamp(3.6rem, 7.2vw, 6.45rem);
+  font-size: clamp(3.4rem, 5.8vw, 5.8rem);
   font-weight: 400;
-  line-height: 0.78;
+  line-height: 0.88;
 }
 
 .hero-copy {
   max-width: 610px;
   margin: 30px 0 0;
-  color: var(--text);
+  color: rgba(250, 248, 244, 0.92);
   font-size: 1.05rem;
+  text-shadow: 0 10px 30px rgba(0, 0, 0, 0.24);
 }
 
 .hero-actions,
@@ -355,9 +347,9 @@ svg {
 }
 
 .btn-ghost {
-  color: var(--navy);
-  border: 1px solid rgba(36, 59, 83, 0.38);
-  background: rgba(250, 248, 244, 0.24);
+  color: var(--paper);
+  border: 1px solid rgba(250, 248, 244, 0.64);
+  background: rgba(20, 28, 35, 0.12);
   backdrop-filter: blur(14px);
 }
 
@@ -376,16 +368,16 @@ svg {
 .benefits {
   display: grid;
   grid-template-columns: repeat(4, minmax(0, 1fr));
-  width: min(100%, 1280px);
-  margin: 0 auto;
-  padding: 34px 24px;
+  width: 100%;
+  margin: 0;
+  padding: 0;
   background: var(--beige);
   border-bottom: 1px solid rgba(216, 206, 194, 0.7);
 }
 
 .benefit {
   min-height: 150px;
-  padding: 20px 32px;
+  padding: 34px 34px;
   text-align: center;
   border-right: 1px solid rgba(166, 124, 82, 0.22);
 }
@@ -1142,6 +1134,16 @@ svg {
   align-items: center;
 }
 
+.about-copy {
+  display: grid;
+  justify-items: start;
+}
+
+.about-cta {
+  justify-self: start;
+  margin-top: 26px;
+}
+
 .about-photo {
   overflow: hidden;
   border-radius: var(--radius);
@@ -1152,22 +1154,6 @@ svg {
   width: 100%;
   aspect-ratio: 1.15 / 1;
   object-fit: cover;
-}
-
-.about-list {
-  display: grid;
-  grid-template-columns: repeat(2, minmax(0, 1fr));
-  gap: 10px;
-  margin: 28px 0;
-}
-
-.about-list span {
-  padding: 13px 14px;
-  border-radius: var(--radius);
-  background: var(--beige);
-  color: var(--navy);
-  font-size: 0.88rem;
-  font-weight: 700;
 }
 
 .location {
@@ -1411,11 +1397,17 @@ svg {
   font-size: 0.82rem;
 }
 
-.whatsapp-float {
+.floating-socials {
   position: fixed;
   z-index: 45;
   right: 22px;
   bottom: 22px;
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.social-float {
   display: inline-flex;
   width: 58px;
   height: 58px;
@@ -1423,25 +1415,37 @@ svg {
   justify-content: center;
   gap: 0;
   overflow: hidden;
-  color: var(--white);
+  color: var(--logo-brown);
+  border: 1px solid rgba(91, 79, 71, 0.5);
   border-radius: 50%;
-  background: #25D366;
-  box-shadow: 0 18px 38px rgba(37, 211, 102, 0.34);
+  background: rgba(250, 248, 244, 0.94);
+  box-shadow: 0 18px 38px rgba(36, 59, 83, 0.18);
+  backdrop-filter: blur(10px);
   transition: width 220ms ease, border-radius 220ms ease, transform 180ms ease, box-shadow 180ms ease;
 }
 
-.whatsapp-float:hover,
-.whatsapp-float:focus-visible {
+.social-float:hover,
+.social-float:focus-visible {
   transform: translateY(-3px);
-  box-shadow: 0 22px 44px rgba(37, 211, 102, 0.44);
+  border-color: rgba(91, 79, 71, 0.82);
+  box-shadow: 0 22px 44px rgba(36, 59, 83, 0.24);
 }
 
-.whatsapp-float svg {
+.social-float svg {
   flex: 0 0 auto;
   width: 30px;
   height: 30px;
+}
+
+.whatsapp-float svg {
   fill: currentColor;
   stroke: none;
+}
+
+.instagram-float svg {
+  fill: none;
+  stroke: currentColor;
+  stroke-width: 1.8;
 }
 
 .whatsapp-float span {
@@ -1525,6 +1529,10 @@ svg {
     grid-template-columns: 1fr;
   }
 
+  .about-cta {
+    justify-self: start;
+  }
+
   .booking-panel {
     position: static;
   }
@@ -1542,16 +1550,12 @@ svg {
 @media (max-width: 760px) {
   .site-header {
     margin-top: 12px;
-    border-radius: 22px;
+    border-radius: 12px;
   }
 
   .brand img {
-    width: 50px;
-    height: 50px;
-  }
-
-  .brand-text strong {
-    font-size: 1.25rem;
+    width: 54px;
+    height: 54px;
   }
 
   .hero {
@@ -1563,8 +1567,15 @@ svg {
 
   .hero-overlay {
     background:
-      linear-gradient(180deg, rgba(250, 248, 244, 0.95), rgba(250, 248, 244, 0.72) 45%, rgba(250, 248, 244, 0.34)),
-      linear-gradient(90deg, rgba(250, 248, 244, 0.92), rgba(250, 248, 244, 0.28));
+      linear-gradient(180deg, rgba(20, 28, 35, 0.62), rgba(20, 28, 35, 0.48) 48%, rgba(20, 28, 35, 0.18)),
+      linear-gradient(90deg, rgba(20, 28, 35, 0.6), rgba(20, 28, 35, 0.18));
+  }
+
+  .hero-logo {
+    top: 18px;
+    right: 18px;
+    width: 72px;
+    height: 72px;
   }
 
   .hero h1 {
@@ -1572,12 +1583,12 @@ svg {
   }
 
   .script-line {
-    font-size: clamp(3.2rem, 15vw, 5.1rem);
+    font-size: clamp(2.85rem, 12.5vw, 4.55rem);
   }
 
   .benefits {
     grid-template-columns: 1fr;
-    padding: 18px;
+    padding: 0;
   }
 
   .benefit {
@@ -1598,7 +1609,6 @@ svg {
   .nearby-cards,
   .fact-grid,
   .info-columns,
-  .about-list,
   .distance-list,
   .form-row,
   .form-row:first-child,
@@ -1642,19 +1652,18 @@ svg {
     font-size: 0.68rem;
   }
 
-  .whatsapp-float {
+  .floating-socials {
     right: 16px;
     bottom: 16px;
+  }
+
+  .social-float {
     width: 52px;
     height: 52px;
   }
 }
 
 @media (max-width: 460px) {
-  .brand-text small {
-    display: none;
-  }
-
   .calendar-toolbar {
     grid-template-columns: 38px 1fr 38px;
   }
