@@ -16,33 +16,62 @@ const monthNames = [
   "Prosinac"
 ];
 
-const sharedApartmentPhotos = [
-  "photos/apartmani/IMG_9721.JPG",
-  "photos/apartmani-web/IMG_4583.jpg",
-  "photos/apartmani-web/IMG_4584.jpg",
-  "photos/apartmani-web/IMG_4585.jpg",
-  "photos/apartmani-web/IMG_4586.jpg",
-  "photos/apartmani-web/IMG_4587.jpg",
-  "photos/apartmani-web/IMG_4588.jpg",
-  "photos/apartmani-web/IMG_4589.jpg",
-  "photos/apartmani-web/IMG_4590.jpg",
-  "photos/apartmani-web/IMG_4591.jpg",
-  "photos/apartmani-web/IMG_4592.jpg",
-  "photos/apartmani-web/IMG_4593.jpg",
-  "photos/apartmani-web/IMG_4594.jpg",
-  "photos/apartmani-web/IMG_4595.jpg",
-  "photos/apartmani-web/IMG_4596.jpg",
-  "photos/apartmani-web/IMG_4601.jpg",
-  "photos/apartmani-web/IMG_4602.jpg",
-  "photos/apartmani-web/IMG_4603.jpg",
-  "photos/apartmani-web/IMG_4604.jpg",
-  "photos/apartmani-web/IMG_4605.jpg",
-  "photos/apartmani-web/IMG_4607.jpg",
-  "photos/apartmani-web/IMG_4608.jpg",
-  "photos/apartmani-web/IMG_4609.jpg",
-  "photos/apartmani-web/IMG_4610.jpg",
-  "photos/apartmani-web/IMG_4611.jpg",
-  "photos/apartmani-web/IMG_4612.jpg"
+const coralPhotos = [
+  "photos/apartmani-web/coral/8159D1B0-5C84-4DAF-9D69-7463F8DA547C.jpg",
+  "photos/apartmani-web/coral/IMG_4596.jpg",
+  "photos/apartmani-web/coral/IMG_4612.jpg",
+  "photos/apartmani-web/coral/IMG_4613.jpg",
+  "photos/apartmani-web/coral/IMG_4608.jpg",
+  "photos/apartmani-web/coral/IMG_4611.jpg",
+  "photos/apartmani-web/coral/IMG_4610.jpg",
+  "photos/apartmani-web/coral/IMG_4609.jpg",
+  "photos/apartmani-web/coral/IMG_4604.jpg",
+  "photos/apartmani-web/coral/IMG_4602.jpg",
+  "photos/apartmani-web/coral/IMG_4603.jpg",
+  "photos/apartmani-web/coral/IMG_4605.jpg",
+  "photos/apartmani-web/coral/IMG_4606.jpg",
+  "photos/apartmani-web/coral/IMG_4607.jpg",
+  "photos/apartmani-web/coral/IMG_4601.jpg"
+];
+
+const pearlPhotos = [
+  "photos/apartmani-web/pearl/IMG_4593.jpg",
+  "photos/apartmani-web/pearl/IMG_4594.jpg",
+  "photos/apartmani-web/pearl/IMG_4595.jpg",
+  "photos/apartmani-web/pearl/IMG_4589.jpg",
+  "photos/apartmani-web/pearl/IMG_4590.jpg",
+  "photos/apartmani-web/pearl/IMG_4591.jpg",
+  "photos/apartmani-web/pearl/IMG_4592.jpg",
+  "photos/apartmani-web/pearl/IMG_4584.jpg",
+  "photos/apartmani-web/pearl/IMG_4585.jpg",
+  "photos/apartmani-web/pearl/IMG_4586.jpg",
+  "photos/apartmani-web/pearl/IMG_4587.jpg",
+  "photos/apartmani-web/pearl/IMG_4588.jpg",
+  "photos/apartmani-web/pearl/IMG_4583.jpg",
+  "photos/apartmani-web/pearl/IMG_4582.jpg"
+];
+
+const surroundingPhotos = [
+  "photos/apartmani-web/okolica/IMG_1509.jpg",
+  "photos/apartmani-web/okolica/IMG_3703.jpg",
+  "photos/apartmani-web/okolica/IMG_1508.jpg",
+  "photos/apartmani-web/okolica/IMG_1521.jpg",
+  "photos/apartmani-web/okolica/Lena_Christoph032.jpg",
+  "photos/apartmani-web/okolica/Lena_Christoph020.jpg",
+  "photos/apartmani-web/okolica/116c75e2-2ebb-449c-b381-b6fed0ae2f91.jpg",
+  "photos/apartmani-web/okolica/4070e254-e893-4604-af25-b4361857a604.jpg",
+  "photos/apartmani-web/okolica/9ac27bc1-1126-4774-b443-4e87f5750e83.jpg",
+  "photos/apartmani-web/okolica/IMG_2741.jpg",
+  "photos/apartmani-web/okolica/IMG_2812.jpg",
+  "photos/apartmani-web/okolica/IMG_2865.jpg",
+  "photos/apartmani-web/okolica/IMG_2948.jpg",
+  "photos/apartmani-web/okolica/IMG_3250.jpg",
+  "photos/apartmani-web/okolica/IMG_3319.jpg",
+  "photos/apartmani-web/okolica/IMG_3690.jpg",
+  "photos/apartmani-web/okolica/IMG_3700.jpg",
+  "photos/apartmani-web/okolica/IMG_3711.jpg",
+  "photos/apartmani-web/okolica/IMG_7062.jpg",
+  "photos/apartmani-web/okolica/IMG_9721.jpg"
 ];
 
 const apartments = [
@@ -50,7 +79,8 @@ const apartments = [
     id: "apt-1",
     name: "Coral",
     floor: "1. kat, jedan od dva apartmana jedan do drugog",
-    image: "galerija/8159D1B0-5C84-4DAF-9D69-7463F8DA547C.jpg",
+    image: "photos/apartmani-web/coral/IMG_4608.jpg",
+    gallery: coralPhotos,
     lead: "Svijetao apartman od 40 m2 na prvom katu, savršen za opušten boravak para ili obitelji do četiri osobe.",
     rooms: [
       "Dnevni boravak s kaučem na razvlačenje",
@@ -85,7 +115,8 @@ const apartments = [
     id: "apt-2",
     name: "Pearl",
     floor: "1. kat, drugi apartman pored apartmana Coral",
-    image: "photos/apartmani/IMG_9721.JPG",
+    image: "photos/apartmani-web/pearl/IMG_4595.jpg",
+    gallery: pearlPhotos,
     lead: "Udoban i moderno uređen apartman s toplom atmosferom, idealan za miran obiteljski odmor blizu mora.",
     rooms: [
       "Dnevni boravak s kaučem na razvlačenje",
@@ -120,7 +151,8 @@ const apartments = [
     id: "apt-3",
     name: "Sea",
     floor: "2. kat",
-    image: "galerija/116c75e2-2ebb-449c-b381-b6fed0ae2f91.jpg",
+    image: "photos/apartmani-web/okolica/116c75e2-2ebb-449c-b381-b6fed0ae2f91.jpg",
+    gallery: surroundingPhotos,
     lead: "Prostran apartman s mediteranskim ugođajem i ugodnim balkonom za lagane ljetne večeri uz obalu.",
     rooms: [
       "Dnevni boravak s kaučem na razvlačenje",
@@ -189,13 +221,17 @@ const elements = {
   editorOccupied: document.querySelector("[data-editor-occupied]"),
   saveDay: document.querySelector("[data-save-day]"),
   contactForm: document.querySelector("[data-contact-form]"),
-  formStatus: document.querySelector("[data-form-status]")
+  formStatus: document.querySelector("[data-form-status]"),
+  languageSwitcher: document.querySelector("[data-language-switcher]"),
+  languageToggle: document.querySelector("[data-language-toggle]"),
+  languageCurrent: document.querySelector("[data-language-current]")
 };
 
 init();
 
 function init() {
   bindNavigation();
+  bindLanguageSwitcher();
   bindApartmentCards();
   bindCalendar();
   bindContactForm();
@@ -246,6 +282,39 @@ function bindNavigation() {
       elements.navToggle.setAttribute("aria-expanded", "false");
       showHeaderTemporarily();
     });
+  });
+}
+
+function bindLanguageSwitcher() {
+  if (!elements.languageSwitcher || !elements.languageToggle) return;
+
+  const closeMenu = () => {
+    elements.languageSwitcher.classList.remove("is-open");
+    elements.languageToggle.setAttribute("aria-expanded", "false");
+  };
+
+  elements.languageToggle.addEventListener("click", () => {
+    const isOpen = elements.languageSwitcher.classList.toggle("is-open");
+    elements.languageToggle.setAttribute("aria-expanded", String(isOpen));
+    elements.header.classList.add("is-visible");
+  });
+
+  elements.languageSwitcher.querySelectorAll("[data-language-option]").forEach((button) => {
+    button.addEventListener("click", () => {
+      const language = button.dataset.languageOption;
+      elements.languageCurrent.textContent = language.toUpperCase();
+      document.documentElement.lang = language;
+      elements.languageSwitcher.querySelectorAll("[data-language-option]").forEach((item) => {
+        item.classList.toggle("is-active", item === button);
+      });
+      closeMenu();
+    });
+  });
+
+  document.addEventListener("click", (event) => {
+    if (!elements.languageSwitcher.contains(event.target)) {
+      closeMenu();
+    }
   });
 }
 
@@ -354,7 +423,8 @@ function renderList(list, items) {
 
 function renderGallery() {
   elements.detailGallery.innerHTML = "";
-  sharedApartmentPhotos.forEach((src) => {
+  const gallery = selectedApartment.gallery || surroundingPhotos;
+  gallery.forEach((src) => {
     const tile = document.createElement("div");
     tile.className = "gallery-tile";
 

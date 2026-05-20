@@ -78,7 +78,7 @@ svg {
   left: 0;
   right: 0;
   display: grid;
-  grid-template-columns: auto 1fr auto;
+  grid-template-columns: auto 1fr auto auto;
   align-items: center;
   gap: 28px;
   width: min(100% - 48px, 1240px);
@@ -160,6 +160,8 @@ svg {
 
 .header-cta,
 .btn,
+.language-button,
+.language-menu button,
 .small-action,
 .text-link,
 .icon-button {
@@ -180,6 +182,76 @@ svg {
   letter-spacing: 0.06em;
   text-transform: uppercase;
   box-shadow: 0 16px 30px rgba(166, 124, 82, 0.24);
+}
+
+.language-switcher {
+  position: relative;
+  justify-self: end;
+}
+
+.language-button {
+  display: inline-flex;
+  min-height: 40px;
+  align-items: center;
+  justify-content: center;
+  gap: 8px;
+  padding: 0 13px;
+  color: var(--navy);
+  border: 1px solid rgba(166, 124, 82, 0.32);
+  background: rgba(250, 248, 244, 0.72);
+  font-size: 0.72rem;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.language-button svg {
+  width: 15px;
+  height: 15px;
+  stroke-width: 2;
+}
+
+.language-menu {
+  position: absolute;
+  z-index: 70;
+  top: calc(100% + 8px);
+  right: 0;
+  display: grid;
+  min-width: 86px;
+  padding: 6px;
+  border: 1px solid rgba(216, 206, 194, 0.9);
+  border-radius: var(--radius);
+  background: rgba(250, 248, 244, 0.96);
+  box-shadow: var(--soft-shadow);
+  opacity: 0;
+  pointer-events: none;
+  transform: translateY(-4px);
+  transition: opacity 160ms ease, transform 160ms ease;
+}
+
+.language-switcher.is-open .language-menu {
+  opacity: 1;
+  pointer-events: auto;
+  transform: translateY(0);
+}
+
+.language-menu button {
+  min-height: 34px;
+  padding: 0 12px;
+  color: var(--navy);
+  background: transparent;
+  font-size: 0.72rem;
+  font-weight: 850;
+  letter-spacing: 0.08em;
+  text-align: left;
+  text-transform: uppercase;
+}
+
+.language-menu button:hover,
+.language-menu button:focus-visible,
+.language-menu button.is-active {
+  color: var(--white);
+  background: var(--stone);
 }
 
 .nav-toggle {
@@ -299,9 +371,10 @@ svg {
   margin-top: 12px;
   color: #e3bea0;
   font-family: "Allura", "Segoe Script", cursive;
-  font-size: clamp(3.4rem, 5.8vw, 5.8rem);
+  font-size: clamp(3.4rem, 5.6vw, 5.55rem);
   font-weight: 400;
   line-height: 0.88;
+  white-space: nowrap;
 }
 
 .hero-copy {
@@ -1063,7 +1136,7 @@ svg {
   inset: 0;
   background:
     linear-gradient(90deg, rgba(36, 59, 83, 0.82), rgba(36, 59, 83, 0.24)),
-    url("galerija/116c75e2-2ebb-449c-b381-b6fed0ae2f91.jpg") center / cover;
+    url("photos/apartmani-web/okolica/Lena_Christoph032.jpg") center / cover;
   opacity: 0.92;
 }
 
@@ -1487,17 +1560,31 @@ svg {
 
 @media (max-width: 1100px) {
   .site-header {
-    grid-template-columns: auto auto;
+    grid-template-columns: auto 1fr auto;
     width: min(100% - 28px, 760px);
   }
 
+  .brand {
+    grid-column: 1;
+    grid-row: 1;
+  }
+
   .nav-toggle {
+    grid-column: 3;
+    grid-row: 1;
     display: inline-flex;
+    justify-self: end;
+  }
+
+  .language-switcher {
+    grid-column: 2;
+    grid-row: 1;
     justify-self: end;
   }
 
   .site-nav {
     grid-column: 1 / -1;
+    grid-row: 2;
     display: none;
     width: 100%;
     flex-direction: column;
@@ -1583,7 +1670,8 @@ svg {
   }
 
   .script-line {
-    font-size: clamp(2.85rem, 12.5vw, 4.55rem);
+    font-size: clamp(2.85rem, 12vw, 4.45rem);
+    white-space: normal;
   }
 
   .benefits {
