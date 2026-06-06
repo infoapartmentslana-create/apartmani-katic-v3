@@ -51,6 +51,20 @@ const pearlPhotos = [
   "photos/apartmani-web/pearl/IMG_4582.jpg"
 ];
 
+const seaPhotos = [
+  "photos/apartmani-web/sea/1.jpg",
+  "photos/apartmani-web/sea/4.jpg",
+  "photos/apartmani-web/sea/2.jpg",
+  "photos/apartmani-web/sea/3.jpg",
+  "photos/apartmani-web/pearl/IMG_4593.jpg",
+  "photos/apartmani-web/pearl/IMG_4584.jpg",
+  "photos/apartmani-web/coral/8159D1B0-5C84-4DAF-9D69-7463F8DA547C.jpg",
+  "photos/apartmani-web/coral/IMG_4602.jpg",
+  "photos/apartmani-web/okolica/IMG_1509.jpg",
+  "photos/apartmani-web/okolica/IMG_3703.jpg",
+  "photos/apartmani-web/okolica/116c75e2-2ebb-449c-b381-b6fed0ae2f91.jpg"
+];
+
 const surroundingPhotos = [
   "photos/apartmani-web/okolica/IMG_1509.jpg",
   "photos/apartmani-web/okolica/IMG_3703.jpg",
@@ -151,8 +165,8 @@ const apartments = [
     id: "apt-3",
     name: "Sea",
     floor: "2. kat",
-    image: "photos/apartmani-web/okolica/116c75e2-2ebb-449c-b381-b6fed0ae2f91.jpg",
-    gallery: surroundingPhotos,
+    image: "photos/apartmani-web/sea/1.jpg",
+    gallery: seaPhotos,
     lead: "Prostran apartman s mediteranskim ugođajem i ugodnim balkonom za lagane ljetne večeri uz obalu.",
     rooms: [
       "Dnevni boravak s kaučem na razvlačenje",
@@ -673,9 +687,21 @@ function saveCalendarData(apartmentId, data) {
 function getDayData(iso) {
   const calendarData = loadCalendarData(selectedApartment.id);
   return {
-    price: calendarData[iso]?.price || MIN_PRICE,
+    price: calendarData[iso]?.price || getDefaultPrice(iso),
     occupied: Boolean(calendarData[iso]?.occupied)
   };
+}
+
+function getDefaultPrice(iso) {
+  const [, month, day] = iso.split("-").map(Number);
+
+  if (month === 5) return 70;
+  if (month === 6) return day <= 15 ? 75 : 80;
+  if (month === 7) return 80;
+  if (month === 8) return day >= 25 ? 85 : 90;
+  if (month === 9) return day <= 15 ? 75 : 70;
+
+  return MIN_PRICE;
 }
 
 function rangeHasUnavailableDate(startIso, endIso) {
