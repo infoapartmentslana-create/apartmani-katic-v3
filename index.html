@@ -3,8 +3,17 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Apartmani Katić u Rtini Miočići, prvi red do mora, privatni parking, WiFi i mirna obiteljska atmosfera.">
+  <meta name="description" content="Apartmani Katić u Rtini Miočići, prvi red do mora, privatni parking, WiFi i mirna obiteljska atmosfera." data-i18n-content="meta.description">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="hr_HR" data-i18n-content="meta.locale">
+  <meta property="og:title" content="Apartmani Katić | Rtina Miočići" data-i18n-content="meta.title">
+  <meta property="og:description" content="Obiteljski apartmani prvi red do mora u Rtini Miočići, s privatnim parkingom, WiFi mrežom i pogledom na more." data-i18n-content="meta.ogDescription">
+  <meta property="og:url" content="https://apartmanikatic.com/">
+  <meta property="og:image" content="https://apartmanikatic.com/photos/apartmani-web/okolica/IMG_1509.webp">
+  <meta name="twitter:card" content="summary_large_image">
   <title>Apartmani Katić | Rtina Miočići</title>
+  <link rel="canonical" href="https://apartmanikatic.com/">
+  <link rel="icon" type="image/webp" href="photos/logo/logo2.webp">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Allura&family=Cormorant+Garamond:wght@500;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
@@ -13,26 +22,26 @@
 </head>
 <body>
   <header class="site-header" data-header>
-    <a class="brand" href="#pocetna" aria-label="Apartmani Katić početna">
-      <img src="photos/logo/logo2.png" alt="Katić Apartments logo">
+    <a class="brand" href="#pocetna" aria-label="Apartmani Katić početna" data-i18n-aria="a11y.home">
+      <img src="photos/logo/logo2.webp" alt="Apartmani Katić logo" data-i18n-alt="a11y.logo">
     </a>
 
-    <button class="nav-toggle" type="button" aria-label="Otvori navigaciju" aria-expanded="false" data-nav-toggle>
+    <button class="nav-toggle" type="button" aria-label="Otvori navigaciju" aria-expanded="false" data-nav-toggle data-i18n-aria="a11y.openNavigation">
       <span></span>
       <span></span>
       <span></span>
     </button>
 
     <nav class="site-nav" data-site-nav>
-      <a href="#pocetna">Početna</a>
-      <a href="#apartmani">Apartmani</a>
-      <a href="#okolina">U blizini</a>
-      <a href="#lokacija">Lokacija</a>
-      <a href="#kontakt">Kontakt</a>
+      <a href="#pocetna" data-i18n="nav.home">Početna</a>
+      <a href="#apartmani" data-i18n="nav.apartments">Apartmani</a>
+      <a href="#okolina" data-i18n="nav.nearby">U blizini</a>
+      <a href="#lokacija" data-i18n="nav.location">Lokacija</a>
+      <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
     </nav>
 
     <div class="language-switcher" data-language-switcher>
-      <button class="language-button" type="button" aria-haspopup="true" aria-expanded="false" data-language-toggle>
+      <button class="language-button" type="button" aria-haspopup="true" aria-expanded="false" aria-label="Odaberi jezik" data-language-toggle data-i18n-aria="a11y.chooseLanguage">
         <span data-language-current>HR</span>
         <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>
       </button>
@@ -43,125 +52,125 @@
       </div>
     </div>
 
-    <a class="header-cta" href="#kontakt">Pošalji upit</a>
+    <a class="header-cta" href="#kontakt" data-i18n="actions.sendInquiry">Pošalji upit</a>
   </header>
 
   <main>
     <section class="hero" id="pocetna">
       <div class="hero-media" aria-hidden="true">
-        <img src="photos/apartmani-web/okolica/IMG_1509.jpg" alt="">
+        <img src="photos/apartmani-web/okolica/IMG_1509.webp" alt="">
       </div>
       <div class="hero-overlay"></div>
-      <a class="hero-logo" href="#pocetna" aria-label="Apartmani Katić početna">
-        <img src="photos/logo/logo2.png" alt="Katić Apartments logo">
+      <a class="hero-logo" href="#pocetna" aria-label="Apartmani Katić početna" data-i18n-aria="a11y.home">
+        <img src="photos/logo/logo2.webp" alt="Apartmani Katić logo" data-i18n-alt="a11y.logo">
       </a>
       <div class="hero-inner">
         <div class="hero-content">
           <h1 class="reveal">
-            Pogled na more.
-            <span>Dani bez žurbe.</span>
-            <span class="script-line">Apartmani za pravi odmor.</span>
+            <span data-i18n="hero.line1">Pogled na more.</span>
+            <span data-i18n="hero.line2">Dani bez žurbe.</span>
+            <span class="script-line" data-i18n="hero.line3">Apartmani za pravi odmor.</span>
           </h1>
-          <p class="hero-copy reveal">
+          <p class="hero-copy reveal" data-i18n="hero.copy">
             Obiteljski apartmani u mirnoj lokaciji, prvi red do mora, s privatnim parkingom i pogledima koji usporavaju dan.
           </p>
           <div class="hero-actions reveal">
-            <a class="btn btn-primary" href="#apartmani">Pogledaj apartmane</a>
-            <a class="btn btn-ghost" href="#lokacija">Vidi lokaciju</a>
+            <a class="btn btn-primary" href="#apartmani" data-i18n="actions.viewApartments">Pogledaj apartmane</a>
+            <a class="btn btn-ghost" href="#lokacija" data-i18n="actions.viewLocation">Vidi lokaciju</a>
           </div>
         </div>
       </div>
     </section>
 
-    <section class="benefits" aria-label="Prednosti apartmana">
+    <section class="benefits" aria-label="Prednosti apartmana" data-i18n-aria="benefits.aria">
       <article class="benefit reveal">
         <span class="line-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><path d="M8 21v-5M16 21v-5M4 10l8-6 8 6M5 10v10h14V10"/><path d="M9 20v-6h6v6"/></svg>
         </span>
-        <h2>Prvi red do mora</h2>
-        <p>Udaljenost od prirodne plaže oko 100 m, od šljunčane oko 150 m.</p>
+        <h2 data-i18n="benefits.seaTitle">Prvi red do mora</h2>
+        <p data-i18n="benefits.seaCopy">Udaljenost od prirodne plaže oko 100 m, od šljunčane oko 150 m.</p>
       </article>
       <article class="benefit reveal">
         <span class="line-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><path d="M12 3c4 4 6 7 6 10a6 6 0 0 1-12 0c0-3 2-6 6-10Z"/><path d="M12 17V9"/></svg>
         </span>
-        <h2>Mirna lokacija</h2>
-        <p>Mirna plaža i siguran ulaz u more omogućuju bezbrižne dane za cijelu obitelj.</p>
+        <h2 data-i18n="benefits.quietTitle">Mirna lokacija</h2>
+        <p data-i18n="benefits.quietCopy">Mirna plaža i siguran ulaz u more omogućuju bezbrižne dane za cijelu obitelj.</p>
       </article>
       <article class="benefit reveal">
         <span class="line-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><path d="M20.8 4.6a5.5 5.5 0 0 0-7.8 0L12 5.6l-1-1a5.5 5.5 0 1 0-7.8 7.8l1 1L12 21l7.8-7.6 1-1a5.5 5.5 0 0 0 0-7.8Z"/></svg>
         </span>
-        <h2>Domaćinski pristup</h2>
-        <p>Topao, jednostavan i obiteljski pristup za goste koji žele odmor bez žurbe.</p>
+        <h2 data-i18n="benefits.hostTitle">Domaćinski pristup</h2>
+        <p data-i18n="benefits.hostCopy">Topao, jednostavan i obiteljski pristup za goste koji žele odmor bez žurbe.</p>
       </article>
       <article class="benefit reveal">
         <span class="line-icon" aria-hidden="true">
           <svg viewBox="0 0 24 24"><circle cx="12" cy="12" r="4"/><path d="M12 2v3M12 19v3M4.9 4.9 7 7M17 17l2.1 2.1M2 12h3M19 12h3M4.9 19.1 7 17M17 7l2.1-2.1"/></svg>
         </span>
-        <h2>Opušten odmor</h2>
-        <p>Balkoni, klima, WiFi, privatni parking i sve što treba za lagan ljetni ritam.</p>
+        <h2 data-i18n="benefits.relaxTitle">Opušten odmor</h2>
+        <p data-i18n="benefits.relaxCopy">Balkoni, klima, WiFi, privatni parking i sve što treba za lagan ljetni ritam.</p>
       </article>
     </section>
 
     <section class="apartments section-pad" id="apartmani">
       <div class="section-intro reveal">
-        <p class="eyebrow">Naši apartmani</p>
-        <h2>Tri apartmana. Jedan miran morski ritam.</h2>
-        <p>
+        <p class="eyebrow" data-i18n="apartments.eyebrow">Naši apartmani</p>
+        <h2 data-i18n="apartments.title">Tri apartmana. Jedan miran morski ritam.</h2>
+        <p data-i18n="apartments.copy">
           Svaki apartman ima 40 m2, privatno parkirno mjesto, WiFi, jedan bračni krevet i kauč na razvlačenje. Kapacitet je 2+2.
         </p>
-        <a class="btn btn-primary" href="#kontakt">Pošalji upit</a>
+        <a class="btn btn-primary" href="#kontakt" data-i18n="actions.sendInquiry">Pošalji upit</a>
       </div>
 
       <div class="apartment-cards">
         <article class="apartment-card reveal">
-          <img src="photos/apartmani-web/coral/8159D1B0-5C84-4DAF-9D69-7463F8DA547C.jpg" alt="Balkon apartmana Coral s pogledom na more">
+          <img src="photos/apartmani-web/coral/8159D1B0-5C84-4DAF-9D69-7463F8DA547C.webp" alt="Balkon apartmana Coral s pogledom na more" data-i18n-alt="cards.coralAlt">
           <div class="card-body">
             <h3>Coral</h3>
-            <ul class="mini-facts" aria-label="Osnovne informacije">
-              <li>2+2 osobe</li>
+            <ul class="mini-facts" aria-label="Osnovne informacije" data-i18n-aria="cards.factsAria">
+              <li data-i18n="cards.guests">2+2 osobe</li>
               <li>40 m2</li>
-              <li>1. kat</li>
+              <li data-i18n="cards.floor1">1. kat</li>
             </ul>
-            <p class="card-note">Prvi kat, balkon za mirna jutra i privatno parkirno mjesto uz objekt.</p>
+            <p class="card-note" data-i18n="cards.coralCopy">Prvi kat, balkon za mirna jutra i privatno parkirno mjesto uz objekt.</p>
             <div class="card-footer">
-              <strong>od 70 EUR / noć</strong>
-              <button type="button" class="text-link" data-open-apartment="apt-1">Detalji i termini</button>
+              <strong data-i18n="cards.fromPrice">od 70 EUR / noć</strong>
+              <button type="button" class="text-link" data-open-apartment="apt-1" data-i18n="cards.details">Detalji i termini</button>
             </div>
           </div>
         </article>
 
         <article class="apartment-card reveal">
-          <img src="photos/apartmani-web/pearl/IMG_4593.jpg" alt="Balkon apartmana Pearl s pogledom na more">
+          <img src="photos/apartmani-web/pearl/IMG_4593.webp" alt="Balkon apartmana Pearl s pogledom na more" data-i18n-alt="cards.pearlAlt">
           <div class="card-body">
             <h3>Pearl</h3>
-            <ul class="mini-facts" aria-label="Osnovne informacije">
-              <li>2+2 osobe</li>
+            <ul class="mini-facts" aria-label="Osnovne informacije" data-i18n-aria="cards.factsAria">
+              <li data-i18n="cards.guests">2+2 osobe</li>
               <li>40 m2</li>
-              <li>1. kat</li>
+              <li data-i18n="cards.floor1">1. kat</li>
             </ul>
-            <p class="card-note">Smješten odmah uz Coral, praktičan za obitelji ili prijatelje koji putuju zajedno.</p>
+            <p class="card-note" data-i18n="cards.pearlCopy">Smješten odmah uz Coral, praktičan za obitelji ili prijatelje koji putuju zajedno.</p>
             <div class="card-footer">
-              <strong>od 70 EUR / noć</strong>
-              <button type="button" class="text-link" data-open-apartment="apt-2">Detalji i termini</button>
+              <strong data-i18n="cards.fromPrice">od 70 EUR / noć</strong>
+              <button type="button" class="text-link" data-open-apartment="apt-2" data-i18n="cards.details">Detalji i termini</button>
             </div>
           </div>
         </article>
 
         <article class="apartment-card reveal">
-          <img src="photos/apartmani-web/sea/1.jpg" alt="Dnevni boravak apartmana Sea">
+          <img src="photos/apartmani-web/sea/1.webp" alt="Dnevni boravak apartmana Sea" data-i18n-alt="cards.seaAlt">
           <div class="card-body">
             <h3>Sea</h3>
-            <ul class="mini-facts" aria-label="Osnovne informacije">
-              <li>2+2 osobe</li>
+            <ul class="mini-facts" aria-label="Osnovne informacije" data-i18n-aria="cards.factsAria">
+              <li data-i18n="cards.guests">2+2 osobe</li>
               <li>40 m2</li>
-              <li>2. kat</li>
+              <li data-i18n="cards.floor2">2. kat</li>
             </ul>
-            <p class="card-note">Drugi kat, prozračan raspored i dobra polazna točka za plaže, šetnje i izlete.</p>
+            <p class="card-note" data-i18n="cards.seaCopy">Drugi kat, prozračan raspored i dobra polazna točka za plaže, šetnje i izlete.</p>
             <div class="card-footer">
-              <strong>od 70 EUR / noć</strong>
-              <button type="button" class="text-link" data-open-apartment="apt-3">Detalji i termini</button>
+              <strong data-i18n="cards.fromPrice">od 70 EUR / noć</strong>
+              <button type="button" class="text-link" data-open-apartment="apt-3" data-i18n="cards.details">Detalji i termini</button>
             </div>
           </div>
         </article>
@@ -171,54 +180,54 @@
     <section class="apartment-detail section-pad is-hidden" id="detalji" aria-live="polite">
       <div class="detail-header">
         <div>
-          <p class="eyebrow">Detalji apartmana</p>
+          <p class="eyebrow" data-i18n="detail.eyebrow">Detalji apartmana</p>
           <h2 data-detail-title>Coral</h2>
           <p data-detail-lead>
             Svijetao apartman od 40 m2 na prvom katu, savršen za opušten boravak para ili obitelji do četiri osobe.
           </p>
         </div>
-        <button class="btn btn-soft" type="button" data-close-detail>Zatvori detalje</button>
+        <button class="btn btn-soft" type="button" data-close-detail data-i18n="detail.close">Zatvori detalje</button>
       </div>
 
       <div class="detail-layout">
         <div class="detail-photo reveal">
-          <img data-detail-image src="photos/apartmani-web/coral/IMG_4608.jpg" alt="">
+          <img data-detail-image src="photos/apartmani-web/coral/IMG_4608.webp" alt="">
           <div class="photo-badge" data-detail-floor>1. kat</div>
         </div>
 
         <div class="detail-info reveal">
           <div class="fact-grid">
             <article>
-              <span>Kapacitet</span>
-              <strong>2+2 osobe</strong>
+              <span data-i18n="detail.capacity">Kapacitet</span>
+              <strong data-i18n="cards.guests">2+2 osobe</strong>
             </article>
             <article>
-              <span>Površina</span>
+              <span data-i18n="detail.size">Površina</span>
               <strong>40 m2</strong>
             </article>
             <article>
-              <span>Kreveti</span>
-              <strong>Bračni + kauč</strong>
+              <span data-i18n="detail.beds">Kreveti</span>
+              <strong data-i18n="detail.bedValue">Bračni + kauč</strong>
             </article>
             <article>
-              <span>Cijena</span>
-              <strong>od 70 EUR</strong>
+              <span data-i18n="detail.price">Cijena</span>
+              <strong data-i18n="detail.priceValue">od 70 EUR</strong>
             </article>
           </div>
 
           <div class="info-columns">
             <div>
-              <h3>Prostorije</h3>
+              <h3 data-i18n="detail.rooms">Prostorije</h3>
               <ul data-room-list></ul>
             </div>
             <div>
-              <h3>Opremljenost</h3>
+              <h3 data-i18n="detail.amenities">Opremljenost</h3>
               <ul data-amenity-list></ul>
             </div>
           </div>
 
           <div class="rules">
-            <h3>Pravila i napomene</h3>
+            <h3 data-i18n="detail.rules">Pravila i napomene</h3>
             <ul data-rule-list></ul>
           </div>
         </div>
@@ -226,68 +235,52 @@
 
       <div class="booking-zone">
         <div class="booking-intro">
-          <p class="eyebrow">Kalendar 2026</p>
-          <h2>Odaberi slobodan termin</h2>
-          <p>
-            Kalendar je ograničen na 2026. godinu. Cijena se može upisati za svaki dan, a gost može odabrati termin od - do i poslati upit.
+          <p class="eyebrow" data-i18n="calendar.eyebrow">Kalendar 2026</p>
+          <h2 data-i18n="calendar.title">Odaberi slobodan termin</h2>
+          <p data-i18n="calendar.copy">
+            Kalendar je ograničen na 2026. godinu. Prikazane su cijene i dostupnost po danima, a gost može odabrati termin od - do i poslati upit.
           </p>
         </div>
 
         <div class="booking-shell">
-          <section class="calendar-card" aria-label="Kalendar raspolozivosti">
+          <section class="calendar-card" aria-label="Kalendar raspoloživosti" data-i18n-aria="calendar.aria">
             <div class="calendar-toolbar">
-              <button class="icon-button" type="button" aria-label="Prethodni mjesec" data-prev-month>
+              <button class="icon-button" type="button" aria-label="Prethodni mjesec" data-prev-month data-i18n-aria="calendar.previousMonth">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m15 18-6-6 6-6"/></svg>
               </button>
               <h3 data-calendar-title>Svibanj 2026</h3>
-              <button class="icon-button" type="button" aria-label="Sljedeći mjesec" data-next-month>
+              <button class="icon-button" type="button" aria-label="Sljedeći mjesec" data-next-month data-i18n-aria="calendar.nextMonth">
                 <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m9 18 6-6-6-6"/></svg>
               </button>
             </div>
 
             <div class="weekday-grid" aria-hidden="true">
-              <span>Pon</span><span>Uto</span><span>Sri</span><span>Čet</span><span>Pet</span><span>Sub</span><span>Ned</span>
+              <span data-i18n="weekdays.mon">Pon</span><span data-i18n="weekdays.tue">Uto</span><span data-i18n="weekdays.wed">Sri</span><span data-i18n="weekdays.thu">Čet</span><span data-i18n="weekdays.fri">Pet</span><span data-i18n="weekdays.sat">Sub</span><span data-i18n="weekdays.sun">Ned</span>
             </div>
             <div class="calendar-grid" data-calendar-grid></div>
 
             <div class="calendar-legend">
-              <span><i class="legend-free"></i>Slobodno</span>
-              <span><i class="legend-selected"></i>Odabrano</span>
-              <span><i class="legend-occupied"></i>Zauzeto</span>
+              <span><i class="legend-free"></i><span data-i18n="calendar.free">Slobodno</span></span>
+              <span><i class="legend-selected"></i><span data-i18n="calendar.selected">Odabrano</span></span>
+              <span><i class="legend-occupied"></i><span data-i18n="calendar.occupied">Zauzeto</span></span>
             </div>
           </section>
 
           <aside class="booking-panel">
             <div class="panel-top">
               <div>
-                <p class="eyebrow">Rezervacijski upit</p>
+                <p class="eyebrow" data-i18n="calendar.inquiryEyebrow">Rezervacijski upit</p>
                 <h3 data-booking-apartment>Coral</h3>
               </div>
-              <button class="small-action" type="button" data-toggle-editor>Uredi dane</button>
             </div>
 
             <div class="selection-summary" data-selection-summary>
-              <p>Odaberi datum dolaska i datum odlaska na kalendaru.</p>
-            </div>
-
-            <div class="day-editor is-hidden" data-day-editor>
-              <h4>Uređivanje dana</h4>
-              <p data-editor-date>Odaberi dan u kalendaru.</p>
-              <label>
-                Cijena za noć
-                <input type="number" min="70" step="1" data-editor-price value="70">
-              </label>
-              <label class="check-row">
-                <input type="checkbox" data-editor-occupied>
-                Označi kao zauzeto
-              </label>
-              <button class="btn btn-primary" type="button" data-save-day>Spremi dan</button>
-              <p class="editor-note">Promjene se spremaju lokalno u ovom browseru.</p>
+              <p data-i18n="calendar.chooseDates">Odaberi datum dolaska i datum odlaska na kalendaru.</p>
             </div>
 
             <div class="panel-actions">
-              <button class="btn btn-primary" type="button" data-send-inquiry disabled>Pošalji upit za termin</button>
-              <button class="btn btn-soft" type="button" data-clear-selection>Očisti odabir</button>
+              <button class="btn btn-primary" type="button" data-send-inquiry disabled data-i18n="calendar.sendDates">Pošalji upit za termin</button>
+              <button class="btn btn-soft" type="button" data-clear-selection data-i18n="calendar.clear">Očisti odabir</button>
             </div>
           </aside>
         </div>
@@ -295,8 +288,7 @@
 
       <div class="photo-gallery-block">
         <div class="gallery-heading">
-          <p class="eyebrow">Fotografije apartmana</p>
-          <h2>Fotografije apartmana i detalja</h2>
+          <p class="eyebrow" data-i18n="gallery.eyebrow">Fotografije apartmana</p>
         </div>
         <div class="detail-gallery" data-detail-gallery></div>
       </div>
@@ -306,37 +298,37 @@
       <div class="nearby-bg" aria-hidden="true"></div>
       <div class="nearby-inner">
         <div class="section-intro light reveal">
-          <p class="eyebrow">U blizini</p>
-          <h2>More, plaža i sve potrebno na par minuta hoda.</h2>
-          <p>
+          <p class="eyebrow" data-i18n="nearby.eyebrow">U blizini</p>
+          <h2 data-i18n="nearby.title">More, plaža i sve potrebno na par minuta hoda.</h2>
+          <p data-i18n="nearby.copy">
             Apartmani su prvi red do mora. Duž obale su prirodne plaže, šljunčana plaža, mala luka, kafići i restorani u mirnom ritmu mjesta.
           </p>
-          <a class="btn btn-primary" href="#lokacija">Vidi kartu</a>
+          <a class="btn btn-primary" href="#lokacija" data-i18n="actions.viewMap">Vidi kartu</a>
         </div>
 
         <div class="nearby-cards">
           <article class="local-card reveal">
-            <img src="photos/apartmani-web/okolica/IMG_3703.jpg" alt="Prirodna plaža i čisto more u blizini Rtine">
+            <img src="photos/apartmani-web/okolica/IMG_3703.webp" alt="Prirodna plaža i čisto more u blizini Rtine" data-i18n-alt="nearby.beachAlt">
             <div>
               <span>100 m</span>
-              <h3>Prirodna plaža i čisto more</h3>
-              <p>Mirna obala za jutarnje kupanje, večernju šetnju i dane bez rasporeda.</p>
+              <h3 data-i18n="nearby.beachTitle">Prirodna plaža i čisto more</h3>
+              <p data-i18n="nearby.beachCopy">Mirna obala za jutarnje kupanje, večernju šetnju i dane bez rasporeda.</p>
             </div>
           </article>
           <article class="local-card reveal">
-            <img src="photos/apartmani-web/okolica/IMG_1521.jpg" alt="Kava i opušten lokalni ritam u blizini apartmana">
+            <img src="photos/apartmani-web/okolica/IMG_1521.webp" alt="Kava i opušten lokalni ritam u blizini apartmana" data-i18n-alt="nearby.localAlt">
             <div>
               <span>300 m</span>
-              <h3>Restorani, kafići i lokalni ritam</h3>
-              <p>U blizini su osnovni sadržaji za jednostavan i opušten boravak.</p>
+              <h3 data-i18n="nearby.localTitle">Restorani, kafići i lokalni ritam</h3>
+              <p data-i18n="nearby.localCopy">U blizini su osnovni sadržaji za jednostavan i opušten boravak.</p>
             </div>
           </article>
           <article class="local-card reveal">
-            <img src="photos/apartmani-web/okolica/IMG_1508.jpg" alt="Obala i izleti prema Zadru, Pagu, Ninu i Velebitu">
+            <img src="photos/apartmani-web/okolica/IMG_1508.webp" alt="Obala i izleti prema Zadru, Pagu, Ninu i Velebitu" data-i18n-alt="nearby.tripsAlt">
             <div>
-              <span>Izleti</span>
+              <span data-i18n="nearby.tripsLabel">Izleti</span>
               <h3>Zadar, Pag, Nin i Velebit</h3>
-              <p>Dobra polazna točka za dnevne izlete, gradove, plaže i prirodu.</p>
+              <p data-i18n="nearby.tripsCopy">Dobra polazna točka za dnevne izlete, gradove, plaže i prirodu.</p>
             </div>
           </article>
         </div>
@@ -345,39 +337,41 @@
 
     <section class="about section-pad" id="o-nama">
       <div class="about-photo reveal">
-        <img src="photos/apartmani-web/okolica/IMG_1509.jpg" alt="More i obala u Rtini Miočići">
+        <img src="photos/apartmani-web/okolica/IMG_1509.webp" alt="More i obala u Rtini Miočići" data-i18n-alt="about.imageAlt">
       </div>
       <div class="about-copy reveal">
-        <p class="eyebrow">O nama</p>
-        <h2>Mi smo obitelj Katić i s veseljem vas dočekujemo u Rtini Miočići.</h2>
-        <p>
+        <p class="eyebrow" data-i18n="about.eyebrow">O nama</p>
+        <h2 data-i18n="about.title">Mi smo obitelj Katić i s veseljem vas dočekujemo u Rtini Miočići.</h2>
+        <p data-i18n="about.copy1">
           Naši apartmani uređeni su s ciljem da se svaki gost osjeća ugodno, opušteno i kao kod kuće. Volimo miran način života uz more i obiteljsku atmosferu - upravo to želimo podijeliti i s našim gostima.
         </p>
-        <p>
+        <p data-i18n="about.copy2">
           Bilo da dolazite na obiteljski odmor, nekoliko mirnih dana uz more ili istraživanje zadarskog kraja, želimo vam pružiti bezbrižan i ugodan boravak. Uvijek smo dostupni za preporuke, pomoć i sve male detalje koji odmor čine ljepšim.
         </p>
-        <a class="btn btn-primary about-cta" href="#kontakt">Kontaktiraj nas</a>
+        <a class="btn btn-primary about-cta" href="#kontakt" data-i18n="actions.contactUs">Kontaktiraj nas</a>
       </div>
     </section>
 
     <section class="location section-pad" id="lokacija">
       <div class="location-copy reveal">
-        <p class="eyebrow">Lokacija</p>
+        <p class="eyebrow" data-i18n="location.eyebrow">Lokacija</p>
         <h2>Rtina 2, 171 H, Rtina Miočići</h2>
-        <p>
+        <p data-i18n="location.copy">
           Apartmani se nalaze u Rtini Miočići, prvi red do mora. Trgovina je udaljena oko 200 m, a restorani i kafići su u krugu od 300 m.
         </p>
         <dl class="distance-list">
-          <div><dt>More</dt><dd>80 m</dd></div>
-          <div><dt>Prirodna plaža</dt><dd>100 m</dd></div>
-          <div><dt>Šljunčana plaža</dt><dd>150 m</dd></div>
-          <div><dt>Dućan</dt><dd>200 m</dd></div>
-          <div><dt>Restorani i kafići</dt><dd>300 m</dd></div>
+          <div><dt data-i18n="location.sea">More</dt><dd>80 m</dd></div>
+          <div><dt data-i18n="location.naturalBeach">Prirodna plaža</dt><dd>100 m</dd></div>
+          <div><dt data-i18n="location.pebbleBeach">Šljunčana plaža</dt><dd>150 m</dd></div>
+          <div><dt data-i18n="location.shop">Dućan</dt><dd>200 m</dd></div>
+          <div><dt data-i18n="location.food">Restorani i kafići</dt><dd>300 m</dd></div>
         </dl>
       </div>
       <div class="map-frame reveal">
         <iframe
           title="Google karta lokacije apartmana Katić"
+          data-map-frame
+          data-i18n-title="location.mapTitle"
           loading="lazy"
           referrerpolicy="no-referrer-when-downgrade"
           src="https://www.google.com/maps?q=Rtina%202%2C%20171%20H%2C%20Rtina%20Miocici%2C%20Croatia&output=embed">
@@ -387,19 +381,19 @@
 
     <section class="contact section-pad" id="kontakt">
       <div class="contact-intro reveal">
-        <p class="eyebrow">Kontakt</p>
-        <h2>Pošalji upit za odabrani termin.</h2>
-        <p>
+        <p class="eyebrow" data-i18n="contact.eyebrow">Kontakt</p>
+        <h2 data-i18n="contact.title">Pošalji upit za odabrani termin.</h2>
+        <p data-i18n="contact.copy">
           Nakon odabira termina u kalendaru, apartman i datumi automatski se popune u formi.
         </p>
         <div class="contact-direct">
-          <h3>Direktan kontakt</h3>
+          <h3 data-i18n="contact.direct">Direktan kontakt</h3>
           <a href="tel:+491788370375">
             <span class="contact-icon" aria-hidden="true">
               <svg viewBox="0 0 24 24"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 1.9.7 2.8a2 2 0 0 1-.4 2.1L8.1 9.9a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.4c.9.3 1.8.6 2.8.7A2 2 0 0 1 22 16.9Z"/></svg>
             </span>
             <span>
-              <small>Mobitel</small>
+              <small data-i18n="contact.phone">Mobitel</small>
               <strong>+49 178 8370375</strong>
             </span>
           </a>
@@ -429,12 +423,16 @@
         </div>
       </div>
 
-      <form class="contact-form reveal" novalidate data-contact-form>
+      <form class="contact-form reveal" action="https://api.web3forms.com/submit" method="POST" novalidate data-contact-form>
+        <input type="hidden" name="access_key" value="0bcd24fc-7fc0-47cf-834e-7538c0dab3b6">
+        <input type="hidden" name="subject" value="Novi upit s web stranice Apartmani Katić" data-i18n-value="form.emailSubject">
+        <input type="hidden" name="from_name" value="Apartmani Katić - web stranica" data-i18n-value="form.fromName">
+        <input type="checkbox" name="botcheck" tabindex="-1" autocomplete="off" hidden>
         <div class="form-row">
           <label>
-            Apartman
+            <span data-i18n="form.apartment">Apartman</span>
             <select name="apartment" data-field="apartment" required>
-              <option value="">Odaberi apartman</option>
+              <option value="" data-i18n="form.chooseApartment">Odaberi apartman</option>
               <option value="Coral">Coral</option>
               <option value="Pearl">Pearl</option>
               <option value="Sea">Sea</option>
@@ -442,12 +440,12 @@
             <span class="form-error" data-error-for="apartment"></span>
           </label>
           <label>
-            Dolazak
+            <span data-i18n="form.arrival">Dolazak</span>
             <input type="date" name="arrival" min="2026-01-01" max="2026-12-31" data-field="arrival" required>
             <span class="form-error" data-error-for="arrival"></span>
           </label>
           <label>
-            Odlazak
+            <span data-i18n="form.departure">Odlazak</span>
             <input type="date" name="departure" min="2026-01-01" max="2026-12-31" data-field="departure" required>
             <span class="form-error" data-error-for="departure"></span>
           </label>
@@ -455,30 +453,30 @@
 
         <div class="form-row">
           <label>
-            Ime
+            <span data-i18n="form.firstName">Ime</span>
             <input type="text" name="firstName" autocomplete="given-name" data-field="firstName" required>
             <span class="form-error" data-error-for="firstName"></span>
           </label>
           <label>
-            Prezime
+            <span data-i18n="form.lastName">Prezime</span>
             <input type="text" name="lastName" autocomplete="family-name" data-field="lastName" required>
             <span class="form-error" data-error-for="lastName"></span>
           </label>
         </div>
 
         <label>
-          E-mail
+          <span data-i18n="form.email">E-mail</span>
           <input type="email" name="email" autocomplete="email" data-field="email" required>
           <span class="form-error" data-error-for="email"></span>
         </label>
 
         <label>
-          Poruka
+          <span data-i18n="form.message">Poruka</span>
           <textarea name="message" rows="6" data-field="message" required></textarea>
           <span class="form-error" data-error-for="message"></span>
         </label>
 
-        <button class="btn btn-primary" type="submit">Pošalji upit</button>
+        <button class="btn btn-primary" type="submit" data-i18n="actions.sendInquiry">Pošalji upit</button>
         <p class="form-status" data-form-status role="status"></p>
       </form>
     </section>
@@ -487,41 +485,41 @@
   <footer class="site-footer">
     <div class="footer-inner">
       <div class="footer-brand">
-        <img src="photos/logo/logo2.png" alt="Katić Apartments logo">
-        <p>Apartmani Katić, Rtina Miočići. Mirna obiteljska adresa prvi red do mora.</p>
+        <img src="photos/logo/logo2.webp" alt="Apartmani Katić logo" data-i18n-alt="a11y.logo">
+        <p data-i18n="footer.brandCopy">Apartmani Katić, Rtina Miočići. Mirna obiteljska adresa prvi red do mora.</p>
       </div>
       <div>
-        <h3>Navigacija</h3>
-        <a href="#pocetna">Početna</a>
-        <a href="#apartmani">Apartmani</a>
-        <a href="#okolina">U blizini</a>
-        <a href="#lokacija">Lokacija</a>
-        <a href="#kontakt">Kontakt</a>
+        <h3 data-i18n="footer.navigation">Navigacija</h3>
+        <a href="#pocetna" data-i18n="nav.home">Početna</a>
+        <a href="#apartmani" data-i18n="nav.apartments">Apartmani</a>
+        <a href="#okolina" data-i18n="nav.nearby">U blizini</a>
+        <a href="#lokacija" data-i18n="nav.location">Lokacija</a>
+        <a href="#kontakt" data-i18n="nav.contact">Kontakt</a>
       </div>
       <div>
-        <h3>Kontakt</h3>
+        <h3 data-i18n="nav.contact">Kontakt</h3>
         <p>Rtina 2, 171 H<br>Rtina Miočići</p>
-        <p>Telefon: <a href="tel:+491788370375">+49 178 8370375</a><br>E-mail: <a href="mailto:apartmanikatic.rtina@gmail.com">apartmanikatic.rtina@gmail.com</a></p>
+        <p><span data-i18n="footer.phone">Telefon</span>: <a href="tel:+491788370375">+49 178 8370375</a><br>E-mail: <a href="mailto:apartmanikatic.rtina@gmail.com">apartmanikatic.rtina@gmail.com</a></p>
       </div>
       <div>
-        <h3>Ukratko</h3>
-        <p>3 apartmana po 40 m2<br>Kapacitet 2+2<br>WiFi i privatni parking</p>
+        <h3 data-i18n="footer.summary">Ukratko</h3>
+        <p><span data-i18n="footer.apartments">3 apartmana po 40 m2</span><br><span data-i18n="footer.capacity">Kapacitet 2+2</span><br><span data-i18n="footer.amenities">WiFi i privatni parking</span></p>
       </div>
     </div>
     <div class="footer-bottom">
       <span>&copy; 2026 Apartmani Katić</span>
-      <span>Impressum / Privatnost</span>
+      <span data-i18n="footer.legal">Impressum / Privatnost</span>
     </div>
   </footer>
 
-  <div class="floating-socials" aria-label="Brzi kontakt">
-    <a class="social-float whatsapp-float" href="https://wa.me/491788370375" target="_blank" rel="noopener" aria-label="Pošalji WhatsApp poruku">
+  <div class="floating-socials" aria-label="Brzi kontakt" data-i18n-aria="a11y.quickContact">
+    <a class="social-float whatsapp-float" href="https://wa.me/491788370375" target="_blank" rel="noopener" aria-label="Pošalji WhatsApp poruku" data-i18n-aria="a11y.whatsapp">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <path d="M12.04 2C6.58 2 2.13 6.45 2.13 11.91c0 1.75.46 3.45 1.32 4.95L2 22l5.27-1.38a9.86 9.86 0 0 0 4.77 1.22h.01c5.46 0 9.91-4.45 9.91-9.91C21.96 6.45 17.51 2 12.04 2Zm5.82 14.2c-.25.71-1.47 1.36-2.05 1.45-.52.08-1.18.12-1.91-.12-.44-.14-1-.33-1.72-.64-3.03-1.31-5.01-4.36-5.16-4.56-.15-.2-1.23-1.64-1.23-3.12 0-1.49.78-2.22 1.06-2.52.27-.3.6-.38.8-.38h.58c.18 0 .44-.07.69.53.25.6.85 2.08.92 2.23.08.15.13.33.03.53-.1.2-.15.32-.3.5-.15.18-.32.4-.45.54-.15.15-.31.32-.13.62.18.3.79 1.3 1.7 2.1 1.17 1.04 2.16 1.36 2.46 1.51.3.15.48.13.66-.08.18-.2.75-.88.95-1.18.2-.3.4-.25.68-.15.28.1 1.78.84 2.08.99.3.15.5.23.58.35.08.13.08.73-.17 1.44Z"/>
       </svg>
-      <span>Pišite nam</span>
+      <span data-i18n="contact.writeUs">Pišite nam</span>
     </a>
-    <a class="social-float instagram-float" href="https://www.instagram.com/apartments.katic/" target="_blank" rel="noopener" aria-label="Otvori Instagram profil">
+    <a class="social-float instagram-float" href="https://www.instagram.com/apartments.katic/" target="_blank" rel="noopener" aria-label="Otvori Instagram profil" data-i18n-aria="a11y.instagram">
       <svg viewBox="0 0 24 24" aria-hidden="true">
         <rect x="3" y="3" width="18" height="18" rx="5"/>
         <circle cx="12" cy="12" r="4"/>

@@ -1,0 +1,22 @@
+{
+  "name": "apartmani-katic",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Web stranica i administracija kalendara za Apartmane Katic",
+  "scripts": {
+    "start": "node server.js",
+    "dev": "node server.js",
+    "dev:netlify": "netlify dev",
+    "build": "node scripts/build.mjs",
+    "test": "node --test --test-isolation=none tests/*.test.mjs"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "dependencies": {
+    "@netlify/blobs": "^10.7.9"
+  },
+  "devDependencies": {
+    "netlify-cli": "^26.1.0"
+  }
+}

@@ -162,7 +162,6 @@ svg {
 .btn,
 .language-button,
 .language-menu button,
-.small-action,
 .text-link,
 .icon-button {
   border: 0;
@@ -480,7 +479,6 @@ svg {
 .apartment-card h3,
 .detail-info h3,
 .booking-panel h3,
-.day-editor h4,
 .site-footer h3 {
   margin: 0;
   color: var(--navy);
@@ -513,7 +511,6 @@ svg {
 
 .section-intro h2,
 .booking-intro h2,
-.gallery-heading h2,
 .about-copy h2,
 .location-copy h2,
 .contact-intro h2,
@@ -910,10 +907,6 @@ svg {
   opacity: 0.38;
 }
 
-.day-cell.is-editing {
-  outline: 3px solid rgba(166, 124, 82, 0.28);
-}
-
 .calendar-empty {
   min-height: 86px;
 }
@@ -971,22 +964,6 @@ svg {
   font-size: 1.8rem;
 }
 
-.small-action {
-  min-height: 36px;
-  padding: 0 12px;
-  color: var(--navy);
-  background: var(--sea);
-  font-size: 0.72rem;
-  font-weight: 850;
-  letter-spacing: 0.05em;
-  text-transform: uppercase;
-}
-
-.small-action.is-active {
-  color: var(--white);
-  background: var(--navy);
-}
-
 .selection-summary {
   padding: 18px;
   border-radius: var(--radius);
@@ -1015,29 +992,6 @@ svg {
   font-weight: 850;
 }
 
-.day-editor {
-  display: grid;
-  gap: 12px;
-  margin-top: 18px;
-  padding: 18px;
-  border: 1px solid rgba(166, 124, 82, 0.28);
-  border-radius: var(--radius);
-  background: var(--paper);
-}
-
-.day-editor.is-hidden {
-  display: none;
-}
-
-.day-editor h4 {
-  font-size: 1.45rem;
-}
-
-.day-editor p {
-  margin: 0;
-}
-
-.day-editor label,
 .contact-form label {
   display: grid;
   gap: 7px;
@@ -1046,7 +1000,6 @@ svg {
   font-weight: 800;
 }
 
-.day-editor input,
 .contact-form input,
 .contact-form textarea,
 .contact-form select {
@@ -1059,7 +1012,6 @@ svg {
   transition: border-color 160ms ease, box-shadow 160ms ease;
 }
 
-.day-editor input,
 .contact-form input,
 .contact-form select {
   min-height: 48px;
@@ -1072,28 +1024,11 @@ svg {
   padding: 13px;
 }
 
-.day-editor input:focus,
 .contact-form input:focus,
 .contact-form textarea:focus,
 .contact-form select:focus {
   border-color: var(--stone);
   box-shadow: 0 0 0 4px rgba(166, 124, 82, 0.14);
-}
-
-.check-row {
-  grid-template-columns: auto 1fr;
-  align-items: center;
-}
-
-.check-row input {
-  width: 18px;
-  height: 18px;
-  min-height: 18px;
-}
-
-.editor-note {
-  color: var(--muted);
-  font-size: 0.78rem;
 }
 
 .photo-gallery-block {
@@ -1102,6 +1037,11 @@ svg {
 
 .gallery-heading {
   margin-bottom: 24px;
+}
+
+.gallery-heading .eyebrow {
+  margin-bottom: 0;
+  font-size: 1.05rem;
 }
 
 .detail-gallery {
@@ -1136,7 +1076,7 @@ svg {
   inset: 0;
   background:
     linear-gradient(90deg, rgba(36, 59, 83, 0.82), rgba(36, 59, 83, 0.24)),
-    url("photos/apartmani-web/okolica/Lena_Christoph032.jpg") center / cover;
+    url("photos/apartmani-web/okolica/Lena_Christoph032.webp") center / cover;
   opacity: 0.92;
 }
 
@@ -1421,6 +1361,10 @@ svg {
   margin: 0;
   color: var(--success);
   font-weight: 800;
+}
+
+.form-status.is-error {
+  color: var(--danger);
 }
 
 .site-footer {

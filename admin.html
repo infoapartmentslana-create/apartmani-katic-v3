@@ -1,0 +1,81 @@
+<!doctype html>
+<html lang="hr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="robots" content="noindex, nofollow, noarchive">
+  <title>Administracija | Apartmani Katić</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="admin.css">
+  <script defer src="admin.js"></script>
+</head>
+<body>
+  <main class="admin-page">
+    <section class="login-view" data-login-view>
+      <form class="login-card" data-login-form novalidate>
+        <img src="photos/logo/logo2.webp" alt="Katić Apartments logo">
+        <p class="eyebrow">Administracija</p>
+        <h1>Prijava</h1>
+        <p class="intro">Pristup upravljanju cijenama i zauzećem apartmana.</p>
+
+        <label>
+          Korisničko ime
+          <input type="text" name="username" autocomplete="username" required>
+        </label>
+        <label>
+          Lozinka
+          <input type="password" name="password" autocomplete="current-password" required>
+        </label>
+
+        <p class="form-error" data-login-error role="alert"></p>
+        <button class="primary-button" type="submit">Prijavi se</button>
+      </form>
+    </section>
+
+    <section class="dashboard is-hidden" data-dashboard>
+      <header class="admin-header">
+        <div class="admin-brand">
+          <img src="photos/logo/logo2.webp" alt="Katić Apartments logo">
+          <div>
+            <p class="eyebrow">Apartmani Katić</p>
+            <h1>Upravljanje kalendarom</h1>
+          </div>
+        </div>
+        <button class="secondary-button" type="button" data-logout>Odjava</button>
+      </header>
+
+      <section class="admin-controls" aria-label="Odabir apartmana i mjeseca">
+        <div class="apartment-tabs" role="tablist" aria-label="Apartman">
+          <button class="is-active" type="button" role="tab" data-apartment="apt-1">Coral</button>
+          <button type="button" role="tab" data-apartment="apt-2">Pearl</button>
+          <button type="button" role="tab" data-apartment="apt-3">Sea</button>
+        </div>
+
+        <div class="month-controls">
+          <button class="icon-button" type="button" aria-label="Prethodni mjesec" data-admin-prev>&larr;</button>
+          <h2 data-admin-month>Lipanj 2026</h2>
+          <button class="icon-button" type="button" aria-label="Sljedeći mjesec" data-admin-next>&rarr;</button>
+        </div>
+
+        <button class="primary-button save-button" type="button" data-save disabled>Spremi promjene</button>
+      </section>
+
+      <div class="status-row">
+        <p data-admin-status>Odaberi apartman i uredi cijenu ili zauzeće pojedinog dana.</p>
+        <span class="dirty-indicator" data-dirty-indicator>Nema nespremljenih promjena</span>
+      </div>
+
+      <section class="calendar-panel" aria-label="Administracijski kalendar">
+        <div class="calendar-scroll">
+          <div class="weekday-grid" aria-hidden="true">
+            <span>Pon</span><span>Uto</span><span>Sri</span><span>Čet</span><span>Pet</span><span>Sub</span><span>Ned</span>
+          </div>
+          <div class="admin-calendar-grid" data-admin-calendar></div>
+        </div>
+      </section>
+    </section>
+  </main>
+</body>
+</html>
